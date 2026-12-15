@@ -20,6 +20,7 @@ CHECK: wide-set eyes? mole left? gap when smiling? center-part hairline? key upp
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
     output_path = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
     parent = os.path.dirname(output_path)
     if parent:
